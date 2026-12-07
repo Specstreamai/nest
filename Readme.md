@@ -113,6 +113,7 @@ This copies them into `.agents/skills`, which Codex and Cursor read. Add `--agen
 - 要查看中文 [指南](https://github.com/nestjs/nest/blob/master/readme_zh.md), 请访问 [docs.nestjs.cn](https://docs.nestjs.cn). :books:
 - [가이드](https://github.com/nestjs/nest/blob/master/readme_kr.md) 문서는 [docs.nestjs.com](https://docs.nestjs.com)에서 확인하실 수 있습니다. :books:
 - [ガイド](https://github.com/nestjs/nest/blob/master/readme_jp.md)は [docs.nestjs.com](https://docs.nestjs.com)でご確認ください。 :books:
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families and 28 languages via REST API and MCP.
 
 ## Questions
 
