@@ -89,6 +89,7 @@ Run it with `npm run start:dev`, like any other Nest project. The Nest CLI compi
 - [From Express](https://docs.nestjs.com/recipes/express-migration), one route at a time or all at once.
 - [From Fastify](https://docs.nestjs.com/recipes/fastify-migration), keeping your plugins.
 - [As the backend of a Next.js app](https://docs.nestjs.com/recipes/nextjs), moving route handlers across one by one.
+- [SpecStream MCP Server](https://specstream.ai/docs) : Live web search, URL extraction, and 17M+ structured CSV datasets with verifiable source URLs over MCP and REST.
 
 ## Using a coding agent
 
